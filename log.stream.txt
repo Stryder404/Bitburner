@@ -1,0 +1,442 @@
+[MAIN] [36m2026-02-23 06:19:04.876[0m [INIT] Launching logger
+[MAIN] [36m2026-02-23 06:19:04.884[0m === INITIAL MAINTENANCE CYCLE START ===
+[SCAN] [36m2026-02-23 06:19:04.884[0m [CYCLE] Scanning network...
+[SCAN] [36m2026-02-23 06:19:04.884[0m [CYCLE] Discovered 70 servers
+[FILE] [36m2026-02-23 06:19:04.884[0m [CYCLE] Building full metadata...
+[FILE] [36m2026-02-23 06:19:04.885[0m [CYCLE] Writing server_list.json
+[AUTO] [36m2026-02-23 06:19:04.885[0m [CYCLE] Launching auto-root
+[AUTO] [36m2026-02-23 06:19:04.893[0m [CYCLE] Waiting for auto-root to finish...
+[ROOT] [36m2026-02-23 06:19:04.900[0m auto_root: starting single-pass root cycle
+[ROOT] [36m2026-02-23 06:19:04.900[0m auto_root: detected 0 port opener(s)
+[ROOT] [36m2026-02-23 06:19:04.900[0m auto_root: no more eligible servers to root. Exiting.
+[TIER] [36m2026-02-23 06:19:05.097[0m [CYCLE] Running tier check
+[TIER] [36m2026-02-23 06:19:05.097[0m [CYCLE] Waiting for tier check to finish...
+[MAIN] [36m2026-02-23 06:19:05.310[0m === INITIAL MAINTENANCE CYCLE COMPLETE ===
+[PURGE] [36m2026-02-23 06:19:05.310[0m [INIT] Launching file purge
+[PURGE] [36m2026-02-23 06:19:05.317[0m [INIT] Waiting for file purge to finish...
+[PURGE] [36m2026-02-23 06:19:05.317[0m === [PURGE] Starting distributed file purge ===
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Beginning DFS network discovery...
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring home
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found n00dles
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found foodnstuff
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found sigma-cosmetics
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found joesguns
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found hong-fang-tea
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found harakiri-sushi
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found iron-gym
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring iron-gym
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring harakiri-sushi
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring hong-fang-tea
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring joesguns
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found max-hardware
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found CSEC
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring CSEC
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found neo-net
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found phantasy
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring phantasy
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found johnson-ortho
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found crush-fitness
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring crush-fitness
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found zb-institute
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found I.I.I.I
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring I.I.I.I
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found rho-construction
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring rho-construction
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found global-pharm
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring global-pharm
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring zb-institute
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring johnson-ortho
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found catalyst
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring catalyst
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found lexo-corp
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring lexo-corp
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring neo-net
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found netlink
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring netlink
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found summit-uni
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring summit-uni
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found alpha-ent
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found aevum-police
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring aevum-police
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found aerocorp
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring aerocorp
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring alpha-ent
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found galactic-cyber
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found snap-fitness
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring snap-fitness
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found omnia
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found unitalife
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring unitalife
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found univ-energy
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found solaris
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring solaris
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found taiyang-digital
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN]   → Found zb-def
+[PURGE] [36m2026-02-23 06:19:05.317[0m [SCAN] Exploring zb-def
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found titan-labs
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring titan-labs
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found stormtech
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found vitalife
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring vitalife
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring stormtech
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found kuai-gong
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring kuai-gong
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found blade
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found clarkinc
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring clarkinc
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found megacorp
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found The-Cave
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring The-Cave
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring megacorp
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring blade
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring taiyang-digital
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found run4theh111z
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring run4theh111z
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring univ-energy
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found infocomm
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring infocomm
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found microdyne
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring microdyne
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found helios
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring helios
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found 4sigma
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring 4sigma
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found b-and-a
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring b-and-a
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring omnia
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found zeus-med
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring zeus-med
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found nova-med
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring nova-med
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found applied-energetics
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring applied-energetics
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found fulcrumtech
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring fulcrumtech
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found omnitek
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found .
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring .
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring omnitek
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found nwo
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found powerhouse-fitness
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring powerhouse-fitness
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring nwo
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found ecorp
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found fulcrumassets
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring fulcrumassets
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring ecorp
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring galactic-cyber
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found deltaone
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring deltaone
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found defcomm
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found icarus
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring icarus
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring defcomm
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring max-hardware
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring sigma-cosmetics
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found nectar-net
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring nectar-net
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found omega-net
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring omega-net
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found avmnite-02h
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring avmnite-02h
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring foodnstuff
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring n00dles
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found zer0
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring zer0
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found silver-helix
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring silver-helix
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found the-hub
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found computek
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring computek
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found rothman-uni
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found syscore
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring syscore
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring rothman-uni
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN]   → Found millenium-fitness
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring millenium-fitness
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Exploring the-hub
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] Network discovery complete — 70 servers found
+[PURGE] [36m2026-02-23 06:19:05.318[0m [SCAN] 8 servers have root access
+[PURGE] [36m2026-02-23 06:19:05.318[0m [PURGE] → Wiping n00dles
+[PURGE] [36m2026-02-23 06:19:05.318[0m [PURGE]   ✓ All .js files removed from n00dles
+[PURGE] [36m2026-02-23 06:19:05.318[0m [PURGE] ← n00dles purge complete (0.00s)
+[PURGE] [36m2026-02-23 06:19:05.318[0m [PURGE] → Wiping foodnstuff
+[PURGE] [36m2026-02-23 06:19:05.318[0m [PURGE]   ✓ All .js files removed from foodnstuff
+[PURGE] [36m2026-02-23 06:19:05.318[0m [PURGE] ← foodnstuff purge complete (0.00s)
+[PURGE] [36m2026-02-23 06:19:05.318[0m [PURGE] → Wiping sigma-cosmetics
+[PURGE] [36m2026-02-23 06:19:05.318[0m [PURGE]   ✓ All .js files removed from sigma-cosmetics
+[PURGE] [36m2026-02-23 06:19:05.318[0m [PURGE] ← sigma-cosmetics purge complete (0.00s)
+[PURGE] [36m2026-02-23 06:19:05.318[0m [PURGE] → Wiping joesguns
+[PURGE] [36m2026-02-23 06:19:05.318[0m [PURGE]   ✓ All .js files removed from joesguns
+[PURGE] [36m2026-02-23 06:19:05.318[0m [PURGE] ← joesguns purge complete (0.00s)
+[PURGE] [36m2026-02-23 06:19:05.318[0m [PURGE] → Wiping hong-fang-tea
+[PURGE] [36m2026-02-23 06:19:05.318[0m [PURGE]   ✓ All .js files removed from hong-fang-tea
+[PURGE] [36m2026-02-23 06:19:05.318[0m [PURGE] ← hong-fang-tea purge complete (0.00s)
+[PURGE] [36m2026-02-23 06:19:05.318[0m [PURGE] → Wiping harakiri-sushi
+[PURGE] [36m2026-02-23 06:19:05.318[0m [PURGE]   ✓ All .js files removed from harakiri-sushi
+[PURGE] [36m2026-02-23 06:19:05.318[0m [PURGE] ← harakiri-sushi purge complete (0.00s)
+[PURGE] [36m2026-02-23 06:19:05.318[0m [PURGE] → Wiping nectar-net
+[PURGE] [36m2026-02-23 06:19:05.318[0m [PURGE]   ✓ All .js files removed from nectar-net
+[PURGE] [36m2026-02-23 06:19:05.318[0m [PURGE] ← nectar-net purge complete (0.00s)
+[PURGE] [36m2026-02-23 06:19:05.318[0m === [PURGE] Finished in 0.00s ===
+[PURGE] [36m2026-02-23 06:19:05.528[0m [INIT] File purge complete
+[SYNC] [36m2026-02-23 06:19:05.528[0m [INIT] Launching file sync
+[SYNC] [36m2026-02-23 06:19:05.537[0m [INIT] Waiting for file sync to finish...
+[SYNC] [36m2026-02-23 06:19:05.538[0m === [SYNC] Starting distributed file sync ===
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Beginning DFS network discovery...
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring home
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found n00dles
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found foodnstuff
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found sigma-cosmetics
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found joesguns
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found hong-fang-tea
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found harakiri-sushi
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found iron-gym
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring iron-gym
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring harakiri-sushi
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring hong-fang-tea
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring joesguns
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found max-hardware
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found CSEC
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring CSEC
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found neo-net
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found phantasy
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring phantasy
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found johnson-ortho
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found crush-fitness
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring crush-fitness
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found zb-institute
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found I.I.I.I
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring I.I.I.I
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found rho-construction
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring rho-construction
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found global-pharm
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring global-pharm
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring zb-institute
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring johnson-ortho
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found catalyst
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring catalyst
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found lexo-corp
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring lexo-corp
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring neo-net
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found netlink
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring netlink
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found summit-uni
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring summit-uni
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found alpha-ent
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found aevum-police
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring aevum-police
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found aerocorp
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring aerocorp
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring alpha-ent
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found galactic-cyber
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found snap-fitness
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring snap-fitness
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found omnia
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found unitalife
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring unitalife
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found univ-energy
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found solaris
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring solaris
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found taiyang-digital
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found zb-def
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring zb-def
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found titan-labs
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring titan-labs
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found stormtech
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found vitalife
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring vitalife
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring stormtech
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found kuai-gong
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring kuai-gong
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found blade
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found clarkinc
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring clarkinc
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found megacorp
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found The-Cave
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring The-Cave
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring megacorp
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring blade
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring taiyang-digital
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found run4theh111z
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring run4theh111z
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring univ-energy
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found infocomm
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring infocomm
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found microdyne
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring microdyne
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found helios
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring helios
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found 4sigma
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring 4sigma
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found b-and-a
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring b-and-a
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring omnia
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found zeus-med
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring zeus-med
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found nova-med
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring nova-med
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found applied-energetics
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring applied-energetics
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found fulcrumtech
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring fulcrumtech
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found omnitek
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found .
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring .
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring omnitek
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found nwo
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found powerhouse-fitness
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring powerhouse-fitness
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring nwo
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found ecorp
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found fulcrumassets
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring fulcrumassets
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring ecorp
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring galactic-cyber
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found deltaone
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring deltaone
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found defcomm
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found icarus
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring icarus
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring defcomm
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring max-hardware
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring sigma-cosmetics
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found nectar-net
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring nectar-net
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found omega-net
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring omega-net
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found avmnite-02h
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring avmnite-02h
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring foodnstuff
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring n00dles
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found zer0
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring zer0
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found silver-helix
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring silver-helix
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found the-hub
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found computek
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring computek
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found rothman-uni
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found syscore
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring syscore
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring rothman-uni
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN]   → Found millenium-fitness
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring millenium-fitness
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Exploring the-hub
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] Network discovery complete — 70 servers found
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SCAN] 8 servers have root access
+[SYNC] [36m2026-02-23 06:19:05.538[0m [FILES] 62 .js files found on home
+[SYNC] [36m2026-02-23 06:19:05.538[0m [SYNC] → Syncing n00dles
+[SYNC] [36m2026-02-23 06:19:05.539[0m [COPY]   ✓ Copied 62 files to n00dles
+[SYNC] [36m2026-02-23 06:19:05.539[0m [SYNC] ← n00dles sync complete (0.00s)
+[SYNC] [36m2026-02-23 06:19:05.539[0m [SYNC] → Syncing foodnstuff
+[SYNC] [36m2026-02-23 06:19:05.539[0m [COPY]   ✓ Copied 62 files to foodnstuff
+[SYNC] [36m2026-02-23 06:19:05.539[0m [SYNC] ← foodnstuff sync complete (0.00s)
+[SYNC] [36m2026-02-23 06:19:05.539[0m [SYNC] → Syncing sigma-cosmetics
+[SYNC] [36m2026-02-23 06:19:05.539[0m [COPY]   ✓ Copied 62 files to sigma-cosmetics
+[SYNC] [36m2026-02-23 06:19:05.539[0m [SYNC] ← sigma-cosmetics sync complete (0.00s)
+[SYNC] [36m2026-02-23 06:19:05.539[0m [SYNC] → Syncing joesguns
+[SYNC] [36m2026-02-23 06:19:05.539[0m [COPY]   ✓ Copied 62 files to joesguns
+[SYNC] [36m2026-02-23 06:19:05.539[0m [SYNC] ← joesguns sync complete (0.00s)
+[SYNC] [36m2026-02-23 06:19:05.539[0m [SYNC] → Syncing hong-fang-tea
+[SYNC] [36m2026-02-23 06:19:05.539[0m [COPY]   ✓ Copied 62 files to hong-fang-tea
+[SYNC] [36m2026-02-23 06:19:05.539[0m [SYNC] ← hong-fang-tea sync complete (0.00s)
+[SYNC] [36m2026-02-23 06:19:05.539[0m [SYNC] → Syncing harakiri-sushi
+[SYNC] [36m2026-02-23 06:19:05.539[0m [COPY]   ✓ Copied 62 files to harakiri-sushi
+[SYNC] [36m2026-02-23 06:19:05.539[0m [SYNC] ← harakiri-sushi sync complete (0.00s)
+[SYNC] [36m2026-02-23 06:19:05.539[0m [SYNC] → Syncing nectar-net
+[SYNC] [36m2026-02-23 06:19:05.539[0m [COPY]   ✓ Copied 62 files to nectar-net
+[SYNC] [36m2026-02-23 06:19:05.539[0m [SYNC] ← nectar-net sync complete (0.00s)
+[SYNC] [36m2026-02-23 06:19:05.539[0m === [SYNC] Finished in 0.00s ===
+[SYNC] [36m2026-02-23 06:19:05.746[0m [INIT] File sync complete
+[ORCH] [36m2026-02-23 06:19:05.747[0m [INIT] Launching orchestrator 'orchestrator.basic.js' on foodnstuff
+[ORCH] [36m2026-02-23 06:19:07.773[0m [ORCH] Confirmed orchestrator 'orchestrator.basic.js' is running
+[HACK] [36m2026-02-23 06:19:55.461[0m HEIST on n00dles from home
+[MAIN] [36m2026-02-23 06:20:08.245[0m === 60-SECOND MAINTENANCE CYCLE START ===
+[SCAN] [36m2026-02-23 06:20:08.245[0m [CYCLE] Scanning network...
+[SCAN] [36m2026-02-23 06:20:08.245[0m [CYCLE] Discovered 70 servers
+[FILE] [36m2026-02-23 06:20:08.245[0m [CYCLE] Building full metadata...
+[FILE] [36m2026-02-23 06:20:08.245[0m [CYCLE] Writing server_list.json
+[AUTO] [36m2026-02-23 06:20:08.245[0m [CYCLE] Launching auto-root
+[AUTO] [36m2026-02-23 06:20:08.245[0m [CYCLE] Waiting for auto-root to finish...
+[TIER] [36m2026-02-23 06:20:08.245[0m [CYCLE] Running tier check
+[TIER] [36m2026-02-23 06:20:08.246[0m [CYCLE] Waiting for tier check to finish...
+[MAIN] [36m2026-02-23 06:20:08.246[0m === 60-SECOND MAINTENANCE CYCLE COMPLETE ===
+[MAIN] [36m2026-02-23 06:21:08.758[0m === 60-SECOND MAINTENANCE CYCLE START ===
+[SCAN] [36m2026-02-23 06:21:08.758[0m [CYCLE] Scanning network...
+[SCAN] [36m2026-02-23 06:21:08.758[0m [CYCLE] Discovered 70 servers
+[FILE] [36m2026-02-23 06:21:08.758[0m [CYCLE] Building full metadata...
+[FILE] [36m2026-02-23 06:21:08.759[0m [CYCLE] Writing server_list.json
+[AUTO] [36m2026-02-23 06:21:08.759[0m [CYCLE] Launching auto-root
+[AUTO] [36m2026-02-23 06:21:08.759[0m [CYCLE] Waiting for auto-root to finish...
+[TIER] [36m2026-02-23 06:21:08.759[0m [CYCLE] Running tier check
+[TIER] [36m2026-02-23 06:21:08.759[0m [CYCLE] Waiting for tier check to finish...
+[MAIN] [36m2026-02-23 06:21:08.759[0m === 60-SECOND MAINTENANCE CYCLE COMPLETE ===
+[HACK] [36m2026-02-23 06:21:34.532[0m HEIST on n00dles from home
+[GROW] [36m2026-02-23 06:21:43.644[0m GROW on n00dles from home
+[MAIN] [36m2026-02-23 06:22:09.183[0m === 60-SECOND MAINTENANCE CYCLE START ===
+[SCAN] [36m2026-02-23 06:22:09.183[0m [CYCLE] Scanning network...
+[SCAN] [36m2026-02-23 06:22:09.183[0m [CYCLE] Discovered 70 servers
+[FILE] [36m2026-02-23 06:22:09.183[0m [CYCLE] Building full metadata...
+[FILE] [36m2026-02-23 06:22:09.184[0m [CYCLE] Writing server_list.json
+[AUTO] [36m2026-02-23 06:22:09.184[0m [CYCLE] Launching auto-root
+[AUTO] [36m2026-02-23 06:22:09.195[0m [CYCLE] Waiting for auto-root to finish...
+[TIER] [36m2026-02-23 06:22:09.195[0m [CYCLE] Running tier check
+[TIER] [36m2026-02-23 06:22:09.195[0m [CYCLE] Waiting for tier check to finish...
+[MAIN] [36m2026-02-23 06:22:09.195[0m === 60-SECOND MAINTENANCE CYCLE COMPLETE ===
+[ORCH] [36m2026-02-23 06:22:23.267[0m [ORCH] Relaunching orchestrator 'orchestrator.basic.js' on foodnstuff
+[ORCH] [36m2026-02-23 06:22:24.281[0m [ORCH] Relaunching orchestrator 'orchestrator.basic.js' on foodnstuff
+[MAIN] [36m2026-02-23 06:22:34.928[0m [INIT] Launching logger
+[MAIN] [36m2026-02-23 06:22:34.939[0m === INITIAL MAINTENANCE CYCLE START ===
+[SCAN] [36m2026-02-23 06:22:34.939[0m [CYCLE] Scanning network...
+[SCAN] [36m2026-02-23 06:22:34.939[0m [CYCLE] Discovered 70 servers
+[FILE] [36m2026-02-23 06:22:34.939[0m [CYCLE] Building full metadata...
+[FILE] [36m2026-02-23 06:22:34.940[0m [CYCLE] Writing server_list.json
+[AUTO] [36m2026-02-23 06:22:34.940[0m [CYCLE] Launching auto-root
+[AUTO] [36m2026-02-23 06:22:34.951[0m [CYCLE] Waiting for auto-root to finish...
+[ROOT] [36m2026-02-23 06:22:34.968[0m auto_root: starting single-pass root cycle
+[ROOT] [36m2026-02-23 06:22:34.969[0m auto_root: detected 0 port opener(s)
+[ROOT] [36m2026-02-23 06:22:34.969[0m auto_root: no more eligible servers to root. Exiting.
+[TIER] [36m2026-02-23 06:22:35.162[0m [CYCLE] Running tier check
+[TIER] [36m2026-02-23 06:22:35.168[0m [CYCLE] Waiting for tier check to finish...
+[MAIN] [36m2026-02-23 06:22:35.380[0m === INITIAL MAINTENANCE CYCLE COMPLETE ===
+[PURGE] [36m2026-02-23 06:22:35.380[0m [INIT] Launching file purge
+[PURGE] [36m2026-02-23 06:22:35.386[0m [INIT] Waiting for file purge to finish...
+[PURGE] [36m2026-02-23 06:22:35.386[0m [INIT] File purge complete
+[SYNC] [36m2026-02-23 06:22:35.386[0m [INIT] Launching file sync
+[SYNC] [36m2026-02-23 06:22:35.394[0m [INIT] Waiting for file sync to finish...
+[SYNC] [36m2026-02-23 06:22:35.394[0m [INIT] File sync complete
+[ORCH] [36m2026-02-23 06:22:35.409[0m [INIT] Launching orchestrator 'orchestrator.basic.js' on foodnstuff
+[ORCH] [36m2026-02-23 06:22:37.432[0m [ORCH] Confirmed orchestrator 'orchestrator.basic.js' is running
+[HACK] [36m2026-02-23 06:23:22.395[0m HEIST on n00dles from home
+[MAIN] [36m2026-02-23 06:23:37.749[0m === 60-SECOND MAINTENANCE CYCLE START ===
+[SCAN] [36m2026-02-23 06:23:37.749[0m [CYCLE] Scanning network...
+[SCAN] [36m2026-02-23 06:23:37.749[0m [CYCLE] Discovered 70 servers
+[FILE] [36m2026-02-23 06:23:37.749[0m [CYCLE] Building full metadata...
+[FILE] [36m2026-02-23 06:23:37.749[0m [CYCLE] Writing server_list.json
+[AUTO] [36m2026-02-23 06:23:37.749[0m [CYCLE] Launching auto-root
+[AUTO] [36m2026-02-23 06:23:37.749[0m [CYCLE] Waiting for auto-root to finish...
+[TIER] [36m2026-02-23 06:23:37.749[0m [CYCLE] Running tier check
+[TIER] [36m2026-02-23 06:23:37.749[0m [CYCLE] Waiting for tier check to finish...
+[MAIN] [36m2026-02-23 06:23:37.749[0m === 60-SECOND MAINTENANCE CYCLE COMPLETE ===
+[MAIN] [36m2026-02-23 06:24:38.215[0m === 60-SECOND MAINTENANCE CYCLE START ===
+[SCAN] [36m2026-02-23 06:24:38.215[0m [CYCLE] Scanning network...
+[SCAN] [36m2026-02-23 06:24:38.215[0m [CYCLE] Discovered 70 servers
+[FILE] [36m2026-02-23 06:24:38.215[0m [CYCLE] Building full metadata...
+[FILE] [36m2026-02-23 06:24:38.215[0m [CYCLE] Writing server_list.json
+[AUTO] [36m2026-02-23 06:24:38.215[0m [CYCLE] Launching auto-root
+[AUTO] [36m2026-02-23 06:24:38.215[0m [CYCLE] Waiting for auto-root to finish...
+[TIER] [36m2026-02-23 06:24:38.215[0m [CYCLE] Running tier check
+[TIER] [36m2026-02-23 06:24:38.215[0m [CYCLE] Waiting for tier check to finish...
+[MAIN] [36m2026-02-23 06:24:38.215[0m === 60-SECOND MAINTENANCE CYCLE COMPLETE ===
+[HACK] [36m2026-02-23 06:24:55.935[0m HEIST on n00dles from home
+[MAIN] [36m2026-02-23 06:25:38.784[0m === 60-SECOND MAINTENANCE CYCLE START ===
+[SCAN] [36m2026-02-23 06:25:38.784[0m [CYCLE] Scanning network...
+[SCAN] [36m2026-02-23 06:25:38.784[0m [CYCLE] Discovered 70 servers
+[FILE] [36m2026-02-23 06:25:38.784[0m [CYCLE] Building full metadata...
+[FILE] [36m2026-02-23 06:25:38.784[0m [CYCLE] Writing server_list.json
+[AUTO] [36m2026-02-23 06:25:38.785[0m [CYCLE] Launching auto-root
+[AUTO] [36m2026-02-23 06:25:38.785[0m [CYCLE] Waiting for auto-root to finish...
+[TIER] [36m2026-02-23 06:25:38.785[0m [CYCLE] Running tier check
+[TIER] [36m2026-02-23 06:25:38.785[0m [CYCLE] Waiting for tier check to finish...
+[MAIN] [36m2026-02-23 06:25:38.785[0m === 60-SECOND MAINTENANCE CYCLE COMPLETE ===

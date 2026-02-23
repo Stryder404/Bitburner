@@ -1,0 +1,632 @@
+[
+  {
+    "hostname": "home",
+    "requiredPorts": 5,
+    "requiredHack": 1,
+    "hasRoot": true,
+    "maxRam": 8,
+    "maxMoney": 0,
+    "minSecurity": 1
+  },
+  {
+    "hostname": "n00dles",
+    "requiredPorts": 0,
+    "requiredHack": 1,
+    "hasRoot": true,
+    "maxRam": 4,
+    "maxMoney": 1750000,
+    "minSecurity": 1
+  },
+  {
+    "hostname": "foodnstuff",
+    "requiredPorts": 0,
+    "requiredHack": 1,
+    "hasRoot": true,
+    "maxRam": 16,
+    "maxMoney": 50000000,
+    "minSecurity": 3
+  },
+  {
+    "hostname": "sigma-cosmetics",
+    "requiredPorts": 0,
+    "requiredHack": 5,
+    "hasRoot": true,
+    "maxRam": 16,
+    "maxMoney": 57500000,
+    "minSecurity": 3
+  },
+  {
+    "hostname": "joesguns",
+    "requiredPorts": 0,
+    "requiredHack": 10,
+    "hasRoot": true,
+    "maxRam": 16,
+    "maxMoney": 62500000,
+    "minSecurity": 5
+  },
+  {
+    "hostname": "hong-fang-tea",
+    "requiredPorts": 0,
+    "requiredHack": 30,
+    "hasRoot": true,
+    "maxRam": 16,
+    "maxMoney": 75000000,
+    "minSecurity": 5
+  },
+  {
+    "hostname": "harakiri-sushi",
+    "requiredPorts": 0,
+    "requiredHack": 40,
+    "hasRoot": true,
+    "maxRam": 16,
+    "maxMoney": 100000000,
+    "minSecurity": 5
+  },
+  {
+    "hostname": "iron-gym",
+    "requiredPorts": 1,
+    "requiredHack": 100,
+    "hasRoot": false,
+    "maxRam": 32,
+    "maxMoney": 500000000,
+    "minSecurity": 10
+  },
+  {
+    "hostname": "max-hardware",
+    "requiredPorts": 1,
+    "requiredHack": 80,
+    "hasRoot": false,
+    "maxRam": 32,
+    "maxMoney": 250000000,
+    "minSecurity": 5
+  },
+  {
+    "hostname": "CSEC",
+    "requiredPorts": 1,
+    "requiredHack": 54,
+    "hasRoot": false,
+    "maxRam": 8,
+    "maxMoney": 0,
+    "minSecurity": 1
+  },
+  {
+    "hostname": "neo-net",
+    "requiredPorts": 1,
+    "requiredHack": 50,
+    "hasRoot": false,
+    "maxRam": 32,
+    "maxMoney": 125000000,
+    "minSecurity": 8
+  },
+  {
+    "hostname": "phantasy",
+    "requiredPorts": 2,
+    "requiredHack": 100,
+    "hasRoot": false,
+    "maxRam": 32,
+    "maxMoney": 600000000,
+    "minSecurity": 7
+  },
+  {
+    "hostname": "johnson-ortho",
+    "requiredPorts": 2,
+    "requiredHack": 290,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 1871586700,
+    "minSecurity": 22
+  },
+  {
+    "hostname": "crush-fitness",
+    "requiredPorts": 2,
+    "requiredHack": 265,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 1417541225,
+    "minSecurity": 14
+  },
+  {
+    "hostname": "zb-institute",
+    "requiredPorts": 5,
+    "requiredHack": 750,
+    "hasRoot": false,
+    "maxRam": 16,
+    "maxMoney": 23557998025,
+    "minSecurity": 22
+  },
+  {
+    "hostname": "I.I.I.I",
+    "requiredPorts": 3,
+    "requiredHack": 362,
+    "hasRoot": false,
+    "maxRam": 64,
+    "maxMoney": 0,
+    "minSecurity": 1
+  },
+  {
+    "hostname": "rho-construction",
+    "requiredPorts": 3,
+    "requiredHack": 476,
+    "hasRoot": false,
+    "maxRam": 16,
+    "maxMoney": 13473116025,
+    "minSecurity": 18
+  },
+  {
+    "hostname": "global-pharm",
+    "requiredPorts": 4,
+    "requiredHack": 847,
+    "hasRoot": false,
+    "maxRam": 32,
+    "maxMoney": 38549011300,
+    "minSecurity": 27
+  },
+  {
+    "hostname": "catalyst",
+    "requiredPorts": 3,
+    "requiredHack": 424,
+    "hasRoot": false,
+    "maxRam": 16,
+    "maxMoney": 10216062450,
+    "minSecurity": 20
+  },
+  {
+    "hostname": "lexo-corp",
+    "requiredPorts": 4,
+    "requiredHack": 679,
+    "hasRoot": false,
+    "maxRam": 128,
+    "maxMoney": 17987450625,
+    "minSecurity": 21
+  },
+  {
+    "hostname": "netlink",
+    "requiredPorts": 3,
+    "requiredHack": 399,
+    "hasRoot": false,
+    "maxRam": 128,
+    "maxMoney": 6875000000,
+    "minSecurity": 21
+  },
+  {
+    "hostname": "summit-uni",
+    "requiredPorts": 3,
+    "requiredHack": 459,
+    "hasRoot": false,
+    "maxRam": 64,
+    "maxMoney": 6477841550,
+    "minSecurity": 17
+  },
+  {
+    "hostname": "alpha-ent",
+    "requiredPorts": 4,
+    "requiredHack": 596,
+    "hasRoot": false,
+    "maxRam": 64,
+    "maxMoney": 15166192575,
+    "minSecurity": 18
+  },
+  {
+    "hostname": "aevum-police",
+    "requiredPorts": 4,
+    "requiredHack": 423,
+    "hasRoot": false,
+    "maxRam": 32,
+    "maxMoney": 6343380275,
+    "minSecurity": 24
+  },
+  {
+    "hostname": "aerocorp",
+    "requiredPorts": 5,
+    "requiredHack": 916,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 26978841600,
+    "minSecurity": 27
+  },
+  {
+    "hostname": "galactic-cyber",
+    "requiredPorts": 5,
+    "requiredHack": 864,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 20485369075,
+    "minSecurity": 19
+  },
+  {
+    "hostname": "snap-fitness",
+    "requiredPorts": 4,
+    "requiredHack": 707,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 11250000000,
+    "minSecurity": 18
+  },
+  {
+    "hostname": "omnia",
+    "requiredPorts": 5,
+    "requiredHack": 932,
+    "hasRoot": false,
+    "maxRam": 64,
+    "maxMoney": 24898455100,
+    "minSecurity": 31
+  },
+  {
+    "hostname": "unitalife",
+    "requiredPorts": 4,
+    "requiredHack": 781,
+    "hasRoot": false,
+    "maxRam": 16,
+    "maxMoney": 25984574225,
+    "minSecurity": 25
+  },
+  {
+    "hostname": "univ-energy",
+    "requiredPorts": 4,
+    "requiredHack": 872,
+    "hasRoot": false,
+    "maxRam": 16,
+    "maxMoney": 27860515700,
+    "minSecurity": 30
+  },
+  {
+    "hostname": "solaris",
+    "requiredPorts": 5,
+    "requiredHack": 813,
+    "hasRoot": false,
+    "maxRam": 64,
+    "maxMoney": 19759687575,
+    "minSecurity": 25
+  },
+  {
+    "hostname": "taiyang-digital",
+    "requiredPorts": 5,
+    "requiredHack": 896,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 20091360625,
+    "minSecurity": 24
+  },
+  {
+    "hostname": "zb-def",
+    "requiredPorts": 4,
+    "requiredHack": 793,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 25930742075,
+    "minSecurity": 20
+  },
+  {
+    "hostname": "titan-labs",
+    "requiredPorts": 5,
+    "requiredHack": 803,
+    "hasRoot": false,
+    "maxRam": 128,
+    "maxMoney": 21110949225,
+    "minSecurity": 25
+  },
+  {
+    "hostname": "stormtech",
+    "requiredPorts": 5,
+    "requiredHack": 1011,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 27391288800,
+    "minSecurity": 27
+  },
+  {
+    "hostname": "vitalife",
+    "requiredPorts": 5,
+    "requiredHack": 877,
+    "hasRoot": false,
+    "maxRam": 16,
+    "maxMoney": 18723644000,
+    "minSecurity": 29
+  },
+  {
+    "hostname": "kuai-gong",
+    "requiredPorts": 5,
+    "requiredHack": 961,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 666094627425,
+    "minSecurity": 32
+  },
+  {
+    "hostname": "blade",
+    "requiredPorts": 5,
+    "requiredHack": 972,
+    "hasRoot": false,
+    "maxRam": 512,
+    "maxMoney": 521584351475,
+    "minSecurity": 30
+  },
+  {
+    "hostname": "clarkinc",
+    "requiredPorts": 5,
+    "requiredHack": 1059,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 583932534750,
+    "minSecurity": 16
+  },
+  {
+    "hostname": "megacorp",
+    "requiredPorts": 5,
+    "requiredHack": 1257,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 1348030396725,
+    "minSecurity": 33
+  },
+  {
+    "hostname": "The-Cave",
+    "requiredPorts": 5,
+    "requiredHack": 925,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 0,
+    "minSecurity": 1
+  },
+  {
+    "hostname": "run4theh111z",
+    "requiredPorts": 4,
+    "requiredHack": 543,
+    "hasRoot": false,
+    "maxRam": 32,
+    "maxMoney": 0,
+    "minSecurity": 1
+  },
+  {
+    "hostname": "infocomm",
+    "requiredPorts": 5,
+    "requiredHack": 880,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 22445356875,
+    "minSecurity": 29
+  },
+  {
+    "hostname": "microdyne",
+    "requiredPorts": 5,
+    "requiredHack": 846,
+    "hasRoot": false,
+    "maxRam": 16,
+    "maxMoney": 15265144175,
+    "minSecurity": 24
+  },
+  {
+    "hostname": "helios",
+    "requiredPorts": 5,
+    "requiredHack": 899,
+    "hasRoot": false,
+    "maxRam": 256,
+    "maxMoney": 17937430600,
+    "minSecurity": 32
+  },
+  {
+    "hostname": "4sigma",
+    "requiredPorts": 5,
+    "requiredHack": 1009,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 388204022150,
+    "minSecurity": 23
+  },
+  {
+    "hostname": "b-and-a",
+    "requiredPorts": 5,
+    "requiredHack": 992,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 492699278875,
+    "minSecurity": 27
+  },
+  {
+    "hostname": "zeus-med",
+    "requiredPorts": 5,
+    "requiredHack": 843,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 37219803075,
+    "minSecurity": 25
+  },
+  {
+    "hostname": "nova-med",
+    "requiredPorts": 4,
+    "requiredHack": 837,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 28829344575,
+    "minSecurity": 20
+  },
+  {
+    "hostname": "applied-energetics",
+    "requiredPorts": 4,
+    "requiredHack": 836,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 19831917425,
+    "minSecurity": 22
+  },
+  {
+    "hostname": "fulcrumtech",
+    "requiredPorts": 5,
+    "requiredHack": 1075,
+    "hasRoot": false,
+    "maxRam": 128,
+    "maxMoney": 40752974975,
+    "minSecurity": 31
+  },
+  {
+    "hostname": "omnitek",
+    "requiredPorts": 5,
+    "requiredHack": 968,
+    "hasRoot": false,
+    "maxRam": 128,
+    "maxMoney": 541327987750,
+    "minSecurity": 31
+  },
+  {
+    "hostname": ".",
+    "requiredPorts": 4,
+    "requiredHack": 507,
+    "hasRoot": false,
+    "maxRam": 16,
+    "maxMoney": 0,
+    "minSecurity": 1
+  },
+  {
+    "hostname": "nwo",
+    "requiredPorts": 5,
+    "requiredHack": 1027,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 740176543025,
+    "minSecurity": 33
+  },
+  {
+    "hostname": "powerhouse-fitness",
+    "requiredPorts": 5,
+    "requiredHack": 1059,
+    "hasRoot": false,
+    "maxRam": 64,
+    "maxMoney": 22500000000,
+    "minSecurity": 20
+  },
+  {
+    "hostname": "ecorp",
+    "requiredPorts": 5,
+    "requiredHack": 1273,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 1719486728875,
+    "minSecurity": 33
+  },
+  {
+    "hostname": "fulcrumassets",
+    "requiredPorts": 5,
+    "requiredHack": 1307,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 25000000,
+    "minSecurity": 33
+  },
+  {
+    "hostname": "deltaone",
+    "requiredPorts": 5,
+    "requiredHack": 806,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 39626798250,
+    "minSecurity": 26
+  },
+  {
+    "hostname": "defcomm",
+    "requiredPorts": 5,
+    "requiredHack": 1019,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 20342207775,
+    "minSecurity": 28
+  },
+  {
+    "hostname": "icarus",
+    "requiredPorts": 5,
+    "requiredHack": 916,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 24813500425,
+    "minSecurity": 31
+  },
+  {
+    "hostname": "nectar-net",
+    "requiredPorts": 0,
+    "requiredHack": 20,
+    "hasRoot": true,
+    "maxRam": 16,
+    "maxMoney": 68750000,
+    "minSecurity": 7
+  },
+  {
+    "hostname": "omega-net",
+    "requiredPorts": 2,
+    "requiredHack": 215,
+    "hasRoot": false,
+    "maxRam": 32,
+    "maxMoney": 1716124425,
+    "minSecurity": 10
+  },
+  {
+    "hostname": "avmnite-02h",
+    "requiredPorts": 2,
+    "requiredHack": 215,
+    "hasRoot": false,
+    "maxRam": 32,
+    "maxMoney": 0,
+    "minSecurity": 1
+  },
+  {
+    "hostname": "zer0",
+    "requiredPorts": 1,
+    "requiredHack": 75,
+    "hasRoot": false,
+    "maxRam": 32,
+    "maxMoney": 187500000,
+    "minSecurity": 8
+  },
+  {
+    "hostname": "silver-helix",
+    "requiredPorts": 2,
+    "requiredHack": 150,
+    "hasRoot": false,
+    "maxRam": 64,
+    "maxMoney": 1125000000,
+    "minSecurity": 10
+  },
+  {
+    "hostname": "the-hub",
+    "requiredPorts": 2,
+    "requiredHack": 325,
+    "hasRoot": false,
+    "maxRam": 64,
+    "maxMoney": 4551798700,
+    "minSecurity": 13
+  },
+  {
+    "hostname": "computek",
+    "requiredPorts": 3,
+    "requiredHack": 386,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 6046727100,
+    "minSecurity": 20
+  },
+  {
+    "hostname": "rothman-uni",
+    "requiredPorts": 3,
+    "requiredHack": 425,
+    "hasRoot": false,
+    "maxRam": 32,
+    "maxMoney": 5540525850,
+    "minSecurity": 17
+  },
+  {
+    "hostname": "syscore",
+    "requiredPorts": 4,
+    "requiredHack": 647,
+    "hasRoot": false,
+    "maxRam": 0,
+    "maxMoney": 12561516575,
+    "minSecurity": 21
+  },
+  {
+    "hostname": "millenium-fitness",
+    "requiredPorts": 3,
+    "requiredHack": 514,
+    "hasRoot": false,
+    "maxRam": 16,
+    "maxMoney": 6250000000,
+    "minSecurity": 18
+  }
+]

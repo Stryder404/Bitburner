@@ -1,0 +1,50 @@
+{
+  "check.pserver.js": {
+    "canPurchase": true,
+    "reason": "ok",
+    "cost": 110000,
+    "ram": 2,
+    "singularity": false
+  },
+  "check.pserver_upgrade.js": {
+    "canPurchase": false,
+    "reason": "no-servers",
+    "cost": null,
+    "ram": 0,
+    "singularity": false
+  },
+  "check.hacknet_node.js": {
+    "canPurchase": true,
+    "reason": "ok",
+    "cost": 21669.986562500006,
+    "ram": 0,
+    "singularity": false
+  },
+  "check.hacknet_level.js": {
+    "canPurchase": true,
+    "reason": "ok",
+    "cost": 3553.3416731391585,
+    "ram": 0,
+    "singularity": false
+  },
+  "check.hacknet_ram.js": {
+    "canPurchase": true,
+    "reason": "ok",
+    "cost": 30000,
+    "ram": 0,
+    "singularity": false
+  },
+  "check.hacknet_core.js": {
+    "canPurchase": true,
+    "reason": "ok",
+    "cost": 500000,
+    "ram": 0
+  },
+  "check.tor.js": {
+    "canPurchase": false,
+    "reason": "insufficient-funds",
+    "cost": 200000,
+    "ram": 0,
+    "singularity": true
+  }
+}

@@ -1,0 +1,25 @@
+# =====================================================================
+# LOG FILTER WHITELIST — log.filter.txt
+# =====================================================================
+# Only tags listed here (not commented out) will appear in the tail.
+# Comment out a tag with # to hide it.
+# =====================================================================
+
+# Core system
+MAIN
+ORCH
+DIST
+AUTO
+TIER
+SCAN
+ROOT
+
+# File operations
+PURGE
+SYNC
+FILE
+
+# Utility + info
+INFO
+WARN
+ERROR
